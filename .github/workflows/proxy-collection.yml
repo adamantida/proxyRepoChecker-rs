@@ -27,7 +27,7 @@ jobs:
     timeout-minutes: 120
     env:
       SET: ${{ github.event.inputs.set || 'all' }}
-      LIMIT: ${{ github.event.inputs.limit || '25000' }}
+      LIMIT: ${{ github.event.inputs.limit || '125000' }}
 
     steps:
       - uses: actions/checkout@v4
